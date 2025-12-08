@@ -1,2 +1,2 @@
 print("Cepin")
-print("NRP")
+print("skalakasmoy")
